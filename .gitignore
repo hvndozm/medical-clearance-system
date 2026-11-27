@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+build/
+coverage/
+*.tsbuildinfo
+
+# Environment files (secrets) — only .env.example is committed
+.env
+.env.*
+!.env.example
+
+# Uploaded files and generated certificates (keep the folders)
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/certificates/*
+!backend/storage/certificates/.gitkeep
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE files (.history = VS Code Local History: holds copies of .env)
+.history/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
